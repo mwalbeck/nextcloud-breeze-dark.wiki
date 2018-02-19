@@ -35,10 +35,11 @@ Currently styled:
 - [x] Metadata
 - [x] User Account Deletion
 - [x] Flow Upload
+- [x] Deck
 - [x] Collabora Online (Currently no plans to make a dark themed version of the editor, but it works as intend)
 - [x] Announcement Center (icons are taken from the core theme instead of the custom theme, so they are black)
 
 Planned: 
-- [ ] Deck
+- [ ] FullTextSearch
 - [ ] Talk
 - [ ] JavaScript XMPP Chat
