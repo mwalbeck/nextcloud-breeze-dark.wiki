@@ -39,7 +39,10 @@ Currently styled:
 - [x] Collabora Online (Currently no plans to make a dark themed version of the editor, but it works as intend)
 - [x] Announcement Center (icons are taken from the core theme instead of the custom theme, so they are black)
 
+Ongoing:
+- [x] FullTextSearch
+- [ ] Weather
+
 Planned: 
-- [ ] FullTextSearch
 - [ ] Talk
 - [ ] JavaScript XMPP Chat
