@@ -1,0 +1,49 @@
+This is the list of currently styled apps. If there is an issue with one of listed apps, you're very welcome to submit a bug report describing the issue. If there is an app you would like to see styled that isn't on the list, then you're very welcome to open up a styling request.
+
+* Activity
+* Announcement Center
+* Audio Player
+* Brute-force settings
+* Bookmarks
+* Calendar
+* Checksum
+* Circles
+* Contacts
+* Dashboard
+* Deck
+* Deleted files
+* External sites
+* File access control
+* Files
+* Files automated tagging
+* First run wizard
+* Flow upload
+* Full Text Search
+* Group folders
+* Impersonate
+* LDAP
+* Log reader
+* Mail
+* Maps
+* Metadata
+* Music
+* News
+* Notes
+* Notifications
+* Passman
+* Passwords
+* Phone Sync
+* Photos
+* Polls
+* Quick Notes
+* Radio
+* Registration
+* Retention
+* System monitoring
+* Tasks
+* Terms of Service
+* Text
+* Two Factor TOTP Provider
+* Two Factor U2F
+* User Account Deletion
+* Weather
