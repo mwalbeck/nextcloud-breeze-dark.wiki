@@ -1,8 +1,6 @@
-Here you can see the progress for the styling of Nextcloud apps. Apps not on the list is currently not planned for styling. If you would like a Nextcloud app which is not on the list to be styled please open a new issue. For more info on how to contribute please checkout [CONTRIBUTING.md](https://github.com/mwalbeck/nextcloud-breeze-dark/blob/master/CONTRIBUTING.md).
-
 Currently styled:
 
-- [x] Nextcloud Core apps
+- [x] Nextcloud Core
 - [x] Calendar
 - [x] Contacts
 - [x] News
