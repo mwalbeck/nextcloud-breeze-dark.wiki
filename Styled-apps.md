@@ -22,6 +22,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Full Text Search
 * Group folders
 * Impersonate
+* JSXC
 * LDAP
 * Log reader
 * Mail
@@ -31,6 +32,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * News
 * Notes
 * Notifications
+* ocDownloader
 * Passman
 * Passwords
 * Phone Sync
