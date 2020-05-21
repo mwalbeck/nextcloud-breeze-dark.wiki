@@ -2,6 +2,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 
 * Activity
 * Announcement Center
+* App Order
 * Audio Player
 * Brute-force settings
 * Bookmarks
