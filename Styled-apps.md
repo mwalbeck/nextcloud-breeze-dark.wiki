@@ -4,12 +4,14 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Announcement Center
 * App Order
 * Audio Player
+* BigBlueButton
 * Brute-force settings
 * Bookmarks
 * Calendar
 * Checksum
 * Circles
 * Contacts
+* Cookbook
 * Dashboard
 * Data Analytics
 * Deck
