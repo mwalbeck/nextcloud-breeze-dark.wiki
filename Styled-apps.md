@@ -22,6 +22,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Files automated tagging
 * First run wizard
 * Flow upload
+* Forms
 * Full Text Search
 * Group folders
 * Impersonate
