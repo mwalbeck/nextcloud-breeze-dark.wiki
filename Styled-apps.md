@@ -24,6 +24,8 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Flow upload
 * Forms
 * Full Text Search
+* GpxMotion
+* GpxPod
 * Group folders
 * Impersonate
 * JSXC
@@ -40,6 +42,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Passman
 * Passwords
 * Phone Sync
+* PhoneTrack
 * Photos
 * Polls
 * Quick Notes
