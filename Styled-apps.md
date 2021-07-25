@@ -10,6 +10,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Calendar
 * Checksum
 * Circles
+* Collectives
 * Contacts
 * Cookbook
 * Dashboard
