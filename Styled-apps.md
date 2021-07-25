@@ -50,6 +50,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Radio
 * Registration
 * Retention
+* SAML
 * System monitoring
 * Tasks
 * Terms of Service
