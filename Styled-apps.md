@@ -55,6 +55,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Tasks
 * Terms of Service
 * Text
+* TimeManager
 * Two Factor TOTP Provider
 * Two Factor U2F
 * User Account Deletion
