@@ -17,6 +17,7 @@ This is the list of currently styled apps. If there is an issue with one of list
 * Data Analytics
 * Deck
 * Deleted files
+* Diary
 * External sites
 * File access control
 * Files
